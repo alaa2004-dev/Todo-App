@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:cloud_firestore/cloud_firestore.dart'; // 👈 استيراد مكتبة الفايربيس للمزامنة أونلاين
-import 'dart:io'; // لفحص حالة الاتصال بالإنترنت
+import 'package:cloud_firestore/cloud_firestore.dart'; 
+import 'dart:io'; 
 import '../models/task_model.dart';
 import '../services/database_helper.dart';
 
